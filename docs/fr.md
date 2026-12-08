@@ -146,3 +146,5 @@ l'intégration air-Q de Home Assistant : la protection de l'API locale, les
 routes, les champs et le traitement des valeurs sont portés en JavaScript.
 Sa notice est dans `THIRD_PARTY_NOTICES.md`. air-Q est une marque de son
 propriétaire ; ce connecteur est gratuit et non officiel.
+
+air-Q et son logo sont des marques de Corant GmbH. Cette intégration est non officielle, sans lien avec Corant GmbH ni approuvée par Corant GmbH.

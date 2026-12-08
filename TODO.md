@@ -40,6 +40,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no logo clause on https://www.air-q.com/en/imprint, /en/terms; logo from the site header https://cdn-static.air-q.com/website/logo-dark.svg
 - **SDK `^0.16.0`** (2026-11-03, migration wave 5): it adds the ai, tts and
   music types; no effect here (`poll_frequency` unused, the devices carry
   `should_poll: false`). `keywords`, `countries` and

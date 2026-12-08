@@ -200,3 +200,5 @@ JavaScript parts of the following project.
 
    END OF TERMS AND CONDITIONS
 ```
+
+air-Q and its logo are trademarks of Corant GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Corant GmbH.

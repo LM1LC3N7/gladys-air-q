@@ -135,3 +135,5 @@ integration: the protection of the local API, the routes, the fields and the
 handling of the values are ported to JavaScript. Its notice is in
 `THIRD_PARTY_NOTICES.md`. air-Q is a trademark of its owner; this connector
 is free and unofficial.
+
+air-Q and its logo are trademarks of Corant GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Corant GmbH.
